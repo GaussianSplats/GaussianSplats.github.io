@@ -60,16 +60,16 @@
     "id": "ca979e53-e091-4a9d-b14e-5eb405da9aea"
   },
   {
-    "title": "To Be Decided",
+    "title": "TanGO: Training-Free 3D Editing via Tangent-Space Guidance and Optimization",
     "presenter": "Kalpi Anjum",
     "timezone": "Europe/Stockholm",
     "start": "2026-12-14T09:30:00.000Z",
     "end": "2026-12-14T10:00:00.000Z",
     "location": "",
-    "paper": "",
-    "slides": "",
-    "authors": "",
-    "abstract": "",
+    "paper": "https://arxiv.org/abs/2607.14927",
+    "slides": "https://docs.google.com/presentation/d/1w_lS2EHw417x7KlmeMxhAOiCqMHYhdK3uyj9-zDbNgQ/edit?usp=sharing",
+    "authors": "Siwoo Lim, Sunjae Yoon, Gwanhyeong Koo, Hyeonseo Yun, Chang D. Yoo",
+    "abstract": "While recent flow-matching 3D generative models (e.g., VecSet) adopt structured representations, their tokens share global context, causing conventional training-free editing to suffer from semantic artifacts such as collapsed preserved regions or incomplete transformations. To address this, we propose TanGO, a training-free framework that enables adaptive per-token steering in the tangent space of generative dynamics. To realize this selective control, we formulate a one-step optimal control rule and determine the strength of each token's control signal using a von Mises-Fisher inspired directional discrepancy derived from the source and target velocity fields. Experiments show that TanGO substantially reduces structural artifacts and achieves state-of-the-art performance, outperforming existing 3D editing baselines.",
     "recording": "",
     "transcript": "",
     "id": "7149f784-60e0-4488-82d0-591d273e4324"
